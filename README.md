@@ -45,5 +45,16 @@ Decrypted: 000881169
 # Where are your file saved too
 I personally did everything inside Thonny so it would automatically save it to the C:\Users\Armin\Python\PythonFiles folder which is Thonny's default spot to save files.  However if you were to run it through a terminal it would save the file to whichever directory your inside when running the script
 
+# My Error Handling
 
+So I made it where if you do the following the script doesn't prompt you with a error and just crash:
+- If you type something that isn't one of the two options of encrypt or decrypt you get stuck in a loop of it asking you over and over again until you enter one of the two options.  In Addition to it not caring about if you use captial or lowercase
+- When decrypting if you give it a name of a file that doesn't exist, it'll still ask you for the key but if the file doesn't exist it'll let you know
+```text
+Error: the script couldn't find the file 'dnjsakd'
+```
+-If you give the script the wrong key it'll prompt you with a message explaining that you either entered the wrong key or that the file isn't encrypted for it to be decrypted
+```text
+Error: you probably entered the wrong key, or the file you gave isn't encrypted
+```
 
