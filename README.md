@@ -44,8 +44,9 @@ Your going to need to go inside the file where your key is saved, and copy it to
 ```text
 Would you like to encrypt or decrypt today? decrypt
 Enter the name of the file you like encrypt or decrypt: MyStudentNumber
-You can now enter your key to decrypt: RJ1P8lHLwLnT_z7bZlITvf38zN9yEEYPNai3jQH4VVI=
-Decrypted: 000881169
+You can now enter your key to decrypt: jRoq0s8ufDQe1c9PgiPXuTWAgNsY1Pdm37-bE2NqWJ8=
+Decrypted Message: 000881169
+Decrypted message saved to MyStudentNumberDecrypted.txt
 ```
 
 # Where are your file saved too
