@@ -53,7 +53,7 @@ So I made it where if you do the following the script doesn't prompt you with a 
 ```text
 Error: the script couldn't find the file 'dnjsakd'
 ```
--If you give the script the wrong key it'll prompt you with a message explaining that you either entered the wrong key or that the file isn't encrypted for it to be decrypted
+- If you give the script the wrong key it'll prompt you with a message explaining that you either entered the wrong key or that the file isn't encrypted for it to even be decrypted
 ```text
 Error: you probably entered the wrong key, or the file you gave isn't encrypted
 ```
