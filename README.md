@@ -19,7 +19,7 @@ I personally did all my building in thonny so all I had to do was press F5 to ru
 
 ---
 
-# Encrypting the message
+# Encrypting and Decrypting the message
 
 For Encryption
 ```text
