@@ -17,6 +17,11 @@ I used one and only one module; the cryptography module, the module uses fernet 
 
 I personally did all my building in thonny so all I had to do was press F5 to run my script.  However if your planning on running it on a terminal you could use the following commands to install python and the module
 
+| Header 1 | Header 2 |
+| --- | --- |
+| Row 1, Col 1 | Row 1, Col 2 |
+| Row 2, Col 1 | Row 2, Col 2 |
+
 | Winget install Python | (in order to install python)|
 |py -m pip install cryptography | (in order to install the cryptography module)|
 
