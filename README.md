@@ -57,4 +57,6 @@ Error: the script couldn't find the file 'dnjsakd'
 ```text
 Error: you probably entered the wrong key, or the file you gave isn't encrypted
 ```
-
+# My Reflection On This Assignment
+The most challenging part was understanding how encryption with keys worked on python and what I could use to complete what the assignment asked for.  I ended up watching this youtube video which help me understand how to use the cryptography module with fernet: https://www.youtube.com/shorts/xl0CIA4ZeG4?feature=share
+It taught me to use fernet.generate_key() to generate a key.  It was super satisfaying to get it to sucessfully be able to encrypt a message and decrypt a message with the same key as its a symmetric encrypting method. In addition to when I got my custom error message to show up when I gave it the wrong file name or wrong key. The assignment also helped me actually use what I learned from our Functions module and File Input/Output module.  I ended up using with open() and used try and except for error handling.  I honestly enjoyed this assignment primarly for the hands on aspect verse tests we've had where most of it was based on theory and simple commands.
