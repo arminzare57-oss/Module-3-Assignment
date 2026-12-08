@@ -1,5 +1,5 @@
 # Module 3 Assignment
-# Text Encryption and Decryption Script by Armin Zare zadeh
+# Text Encryption and Decryption Script by Armin Zare Zadeh
 
 I created a python script with the job to take text from a user and be able to sucessfully encrypt the user's text
 With the addition providing the user who encrypted the text with a key that they can also use to decrypt their message using the same script.
