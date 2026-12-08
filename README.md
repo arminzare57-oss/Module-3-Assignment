@@ -21,7 +21,7 @@ I personally did all my building in thonny so all I had to do was press F5 to ru
 
 # Encrypting and Decrypting the message
 
-For Encryption
+# For Encryption
 ```text
 Would you like to encrypt or decrypt today? encrypt
 Enter the name of the file you like encrypt or decrypt: MyStudentNumber
